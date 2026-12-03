@@ -1,0 +1,7 @@
+.math-symbol{font-family:Arial,sans-serif;font-style:normal}
+.group-picker{display:block;flex:none;min-width:0}
+.group-picker select{font-size:11px;padding:6px 20px 6px 0;background-color:transparent;max-width:190px;cursor:pointer;field-sizing:content}
+.group-picker[data-active=true] select{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.group-navigation{gap:17px}
+.reference-note a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){.group-picker select{font-size:10px;max-width:170px}.group-navigation{gap:15px}}

@@ -1,0 +1,9 @@
+.map-topline{height:auto;min-height:32px;align-items:flex-start;position:relative;z-index:3}
+.map-topline #breadcrumbs{flex:1;min-width:0;align-items:flex-start;overflow:visible}
+#breadcrumbs .ancestry-breadcrumbs{position:relative;min-width:0;width:100%}
+.ancestry-breadcrumbs>summary{display:none;cursor:pointer;list-style:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ancestry-breadcrumbs>summary::-webkit-details-marker{display:none}
+.ancestry-path{display:flex;align-items:center;gap:3px 7px;flex-wrap:wrap;padding:2px 0 5px}
+#breadcrumbs .ancestry-path button{font-size:11px;line-height:1.4;white-space:nowrap;padding:1px 0;border:0;background:transparent}
+.ancestry-path>span{opacity:.45;font-size:12px}.ancestry-path button.in-lineage{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+@media(max-width:800px){.ancestry-breadcrumbs>summary{display:block;font-size:12px;padding:3px 0}.ancestry-breadcrumbs>summary:after{content:' ▾';color:var(--muted)}.ancestry-breadcrumbs .ancestry-path{display:flex;position:absolute;top:100%;left:0;z-index:12;max-height:240px;overflow:auto;width:min(310px,calc(100vw - 40px));padding:12px;background:var(--surface);box-shadow:0 9px 28px #122c2926}.ancestry-breadcrumbs:not([open]) .ancestry-path{display:none}#breadcrumbs .ancestry-path button{font-size:12px}.map-topline #scope-coverage{font-size:9px}}

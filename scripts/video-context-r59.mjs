@@ -1,0 +1,1 @@
+export const reviewCachedVideoBindings = catalog => catalog;

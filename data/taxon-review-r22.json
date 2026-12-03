@@ -1,0 +1,81 @@
+{
+  "revision": 22,
+  "sources": {
+    "avianStem": "https://www.paleoitalia.it/wp-content/uploads/2024/03/01_Cau_2018_BSPI_571.pdf",
+    "nonAvianExtinction": "https://www.amnh.org/dinosaurs/dinosaur-facts",
+    "pbdbFields": "https://paleobiodb.org/data1.2/taxa/single_doc.html",
+    "synonymReview": "https://theropoddatabase.github.io/Theropoda.htm"
+  },
+  "avianStem": [
+    "Theropoda",
+    "Neotheropoda",
+    "Averostra",
+    "Tetanurae",
+    "Neotetanurae",
+    "Coelurosauria",
+    "Tyrannoraptora",
+    "Maniraptoromorpha",
+    "Maniraptoriformes",
+    "Maniraptora",
+    "Paraves",
+    "Avialae",
+    "Ornithothoraces",
+    "Ornithuromorpha",
+    "Carinatae",
+    "Ornithurae",
+    "Aves"
+  ],
+  "extinctClades": [
+    "Ornithischia",
+    "Sauropoda",
+    "Coelophysoidea",
+    "Ceratosauria",
+    "Allosauroidea",
+    "Megalosauroidea",
+    "Tyrannosauroidea",
+    "Ornithomimosauria",
+    "Therizinosauria",
+    "Alvarezsauria",
+    "Oviraptorosauria",
+    "Dromaeosauridae",
+    "Troodontidae"
+  ],
+  "synonymRecords": [
+    {
+      "recordId": "txn:91103",
+      "name": "Carnosauriformes",
+      "accepted": "Theropoda"
+    },
+    {
+      "recordId": "txn:55483",
+      "name": "Avetheropoda",
+      "accepted": "Neotetanurae",
+      "source": "https://theropoddatabase.github.io/Carnosauria.htm"
+    },
+    {
+      "recordId": "txn:162971",
+      "name": "Dinoaves",
+      "accepted": "Neotetanurae",
+      "source": "https://theropoddatabase.github.io/Carnosauria.htm",
+      "note": "Историческое название с меняющимся употреблением; в этой версии сведено к узлу Neotetanurae по выбранной филогенетической трактовке."
+    }
+  ],
+  "ruNames": {
+    "Neotheropoda": "Неотероподы",
+    "Averostra": "Аверостры",
+    "Tetanurae": "Тетануры",
+    "Neotetanurae": "Неотетануры",
+    "Coelurosauria": "Целурозавры",
+    "Tyrannoraptora": "Тираннорапторы",
+    "Maniraptoromorpha": "Манираптороморфы",
+    "Maniraptoriformes": "Манирапториформы",
+    "Maniraptora": "Манирапторы",
+    "Paraves": "Паравесы",
+    "Avialae": "Авиалы",
+    "Ornithothoraces": "Орнитоторацесы",
+    "Ornithuromorpha": "Орнитуроморфы",
+    "Carinatae": "Килегрудые",
+    "Ornithurae": "Веерохвостые"
+  },
+  "notes": "A source-specific avian stem interpretation, not an assertion of universal consensus. Only existing named records are used. PBDB fossil-occurrence bounds remain separate from divergence estimates. Historical/unresolved names stay accessible without invented modern survival. Carnosauriformes is consolidated with Theropoda; Avetheropoda and the historical name Dinoaves are consolidated with Neotetanurae using the cited theropod taxonomy. R22 also reattaches children of reviewed synonyms to their accepted parent, preventing named taxa from remaining under hidden synonym nodes."
+}

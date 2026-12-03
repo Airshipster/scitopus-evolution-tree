@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "build": 560,
+  "sourceTotal": 13173,
+  "source": "https://api.phylopic.org/images",
+  "sourceSnapshotSha256": "a0ca3327fdd75d28dd2b76d6d65059e99564a06bc574936e72915ea03aac21d0",
+  "taxonomyManifestSha256": "7a7a78b2a49b25a5323ac0b412bc78a2ac138e17904083407a213056b61ce084",
+  "taxonomyFileSha256": "bd4c39874406160eb4f2e93060cb20aec3f8ed210b86d1ebc30c8312762e1f94",
+  "mammalSnapshotSha256": "4d4e936503b0c9ae61aa557f43e8ed245f44ce1875d6c59efd542c823445b311",
+  "paleontologySnapshotsSha256": {
+    "dinosaurs": "3db7fa58b33a3b63c52bc039997834c6e7b0c8604e2e16b0a7f60f5ae479eb1e",
+    "hominoids": "cab7200f477e61fd2cb210f537edad4524dcb891a4be0b84575a7c3e900ffa82"
+  },
+  "gbifEvidenceSha256": "7c3753eb3616f61945653b5e806087e375254f3bb462e1613390274661782bae",
+  "taxonomy": "ott3.7.3",
+  "synthesis": "opentree16.1",
+  "mammalSource": "https://raw.githubusercontent.com/mammaldiversity/mammaldiversity.github.io/refs/heads/master/assets/data/MDD.zip",
+  "mammalVersion": "2.5",
+  "generatedAt": "2026-10-28T00:32:13.736Z",
+  "compressedBytes": 1183128,
+  "sha256": "21c2257fdf25571024079fb5a1cdac839f30f9acbfa9d04b80d78727feb2b013",
+  "stats": {
+    "inputRecords": 13173,
+    "eligibleImages": 12422,
+    "acceptedAssets": 9803,
+    "exactTaxa": 7127,
+    "exactPbdbTaxa": 459,
+    "representativeTaxa": 456,
+    "matchSource": {
+      "ott": 9169,
+      "ncbi": 179,
+      "pbdb": 216,
+      "ottAlias": 155,
+      "ncbiAlias": 1,
+      "gbifName": 42,
+      "gbifAlias": 38,
+      "gbifGroup": 3
+    },
+    "pbdbLinkedAssets": 760,
+    "status": {
+      "living": 1036,
+      "extinct": 1251,
+      "unknown": 7516,
+      "conflicts": 5
+    },
+    "rejected": {
+      "invalidUuid": 0,
+      "duplicateUuid": 0,
+      "license": 751,
+      "missingCredit": 0,
+      "invalidRaster": 0,
+      "invalidScientificName": 79,
+      "missingIdentifiers": 1906,
+      "ambiguousOtt": 0,
+      "missingLocalTaxon": 0,
+      "nameMismatch": 0,
+      "excludedTaxon": 634,
+      "ambiguousNcbi": 0
+    },
+    "groups": {
+      "noLocalOtt": 216,
+      "noKnownStatus": 7504,
+      "partialNotRepresentative": 6,
+      "sourceGroupNotRepresentative": 3,
+      "invalidRange": 0,
+      "brokenAncestry": 0,
+      "ambiguousName": 1775,
+      "speciesOrBelow": 0,
+      "notAncestor": 153,
+      "uncertainPath": 729,
+      "livingAssignments": 941,
+      "extinctAssignments": 70
+    },
+    "representativeLivingTaxa": 412,
+    "representativeExtinctTaxa": 49
+  }
+}

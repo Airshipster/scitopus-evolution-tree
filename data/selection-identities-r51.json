@@ -1,0 +1,16 @@
+[
+  {
+    "ncbi": 9615,
+    "aliases": ["Canis familiaris"],
+    "domesticated": true,
+    "source": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9615",
+    "note": "NCBI lists this as a homotypic synonym of Canis lupus familiaris; sources differ in rank."
+  },
+  {
+    "ncbi": 9685,
+    "aliases": [],
+    "domesticated": true,
+    "source": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9685",
+    "note": "NCBI identifies this taxon as the domestic cat."
+  }
+]

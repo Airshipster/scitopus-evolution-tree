@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "source": "https://www.phylopic.org/",
+  "records": [
+    {
+      "uuid": "37536a9c-db56-42d3-8923-8c5ffdfa637b",
+      "name": "Homo sapiens sapiens",
+      "livingSource": "https://www.nhm.ac.uk/discover/modern-humans-homo-sapiens-when-where-how-did-we-evolve.html",
+      "displayName": "Современный человек",
+      "ott": 5341349,
+      "targets": [
+        {
+          "scientific": "Homo",
+          "ott": 770309
+        },
+        {
+          "scientific": "Homo sapiens",
+          "ott": 770315
+        }
+      ],
+      "file": "/assets/phylopic/37536a9c-db56-42d3-8923-8c5ffdfa637b.png",
+      "width": 156,
+      "height": 512,
+      "author": "Carlo De Rito",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.phylopic.org/images/37536a9c-db56-42d3-8923-8c5ffdfa637b",
+      "sha256": "54c35767b1793bec65e6f461832c4eb754369647eb10605d88e6bcabbc776a88"
+    },
+    {
+      "uuid": "1e15411c-5394-4a9d-a209-76c8ac0c331d",
+      "name": "Oryctolagus cuniculus",
+      "displayName": "Европейский кролик",
+      "ott": 864596,
+      "targets": [
+        {
+          "scientific": "Lagomorpha",
+          "ott": 644242
+        }
+      ],
+      "file": "/assets/phylopic/1e15411c-5394-4a9d-a209-76c8ac0c331d.png",
+      "width": 512,
+      "height": 504,
+      "author": "Steven Traver",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.phylopic.org/images/1e15411c-5394-4a9d-a209-76c8ac0c331d",
+      "sha256": "12f014ea21395fc394bf9d894a3aad8d1af9ee945ea1dbe31aace9026a5696c2"
+    },
+    {
+      "uuid": "6b8ecf3f-a5c2-4ca4-adbc-1c7280c380d4",
+      "name": "Rattus norvegicus",
+      "displayName": "Серая крыса",
+      "ott": 271555,
+      "targets": [
+        {
+          "scientific": "Rodentia",
+          "ott": 864593
+        }
+      ],
+      "file": "/assets/phylopic/6b8ecf3f-a5c2-4ca4-adbc-1c7280c380d4.png",
+      "width": 512,
+      "height": 258,
+      "author": "Arcadia Science",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.phylopic.org/images/6b8ecf3f-a5c2-4ca4-adbc-1c7280c380d4",
+      "sha256": "71480309e00cf06c4dece1db3038a123416fc5c2126804d3e20131cbe085f270"
+    },
+    {
+      "uuid": "6cebfd77-1ad5-449f-8440-c6f9f18f41d8",
+      "name": "Chelonia mydas",
+      "displayName": "Зелёная морская черепаха",
+      "ott": 559133,
+      "targets": [
+        {
+          "scientific": "Testudines",
+          "ott": 639666
+        }
+      ],
+      "file": "/assets/phylopic/6cebfd77-1ad5-449f-8440-c6f9f18f41d8.png",
+      "width": 442,
+      "height": 512,
+      "author": "Danny Anduza",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.phylopic.org/images/6cebfd77-1ad5-449f-8440-c6f9f18f41d8",
+      "sha256": "b5ac5ea9e2df0d152f45319e3aec779f84c2203dd695d8673da06ff80e697238"
+    },
+    {
+      "uuid": "e73c5c1c-7727-4687-bf0b-3957343edfc3",
+      "name": "Rana temporaria",
+      "displayName": "Травяная лягушка",
+      "ott": 14718,
+      "targets": [
+        {
+          "scientific": "Anura",
+          "ott": 991547
+        },
+        {
+          "scientific": "Amphibia",
+          "ott": 544595
+        }
+      ],
+      "file": "/assets/phylopic/e73c5c1c-7727-4687-bf0b-3957343edfc3.png",
+      "width": 492,
+      "height": 512,
+      "author": "Beth Reinke",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.phylopic.org/images/e73c5c1c-7727-4687-bf0b-3957343edfc3",
+      "sha256": "fbe7ce6403f32f5ca872b2dba70d9f4186d4966d2ce81939d37428b8933bd119"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"scitopus-evolution-tree","version":"1.0.0","private":true,"type":"module","uiRevision":60,"engines":{"node":">=22.13.0"},"scripts":{"start":"node server.mjs"}}

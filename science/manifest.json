@@ -1,0 +1,57 @@
+{
+  "source": "Open Tree of Life taxonomy and synthesis index",
+  "uncompressedBytes": 789770240,
+  "sha256": "bd4c39874406160eb4f2e93060cb20aec3f8ed210b86d1ebc30c8312762e1f94",
+  "parts": [
+    {
+      "file": "taxonomy.part-01.gz",
+      "bytes": 26235067,
+      "sha256": "5edeb9f9941f4968057fb3372738cbdc4ab3991da5096b516b0c75edf0f82255"
+    },
+    {
+      "file": "taxonomy.part-02.gz",
+      "bytes": 25825652,
+      "sha256": "8cf1f2c39d15f71d7cff3b4bdc661cf14f0f4db1eaa7eef43ef351a8ff15c280"
+    },
+    {
+      "file": "taxonomy.part-03.gz",
+      "bytes": 22432416,
+      "sha256": "ac0d757c37b4d7de7d8398255fe6c816619e22929745e0fc7d40614b8b699f2a"
+    },
+    {
+      "file": "taxonomy.part-04.gz",
+      "bytes": 25787430,
+      "sha256": "70c7bacba54b897b65b89e7aa9f23ec1a9a56d8cded4d7c4c21f674d4d71eaae"
+    },
+    {
+      "file": "taxonomy.part-05.gz",
+      "bytes": 30702334,
+      "sha256": "1690f855ed56934cf5fb78d9a4ee15428f6202150dd82bccc823d4bd6280b7f8"
+    },
+    {
+      "file": "taxonomy.part-06.gz",
+      "bytes": 32490266,
+      "sha256": "9ae7b8f089849084681d8ba2269ef51bfdbe968dbf95a4f0b65dfdbba5df5070"
+    },
+    {
+      "file": "taxonomy.part-07.gz",
+      "bytes": 34258994,
+      "sha256": "6e48fd9cc12192c88df218647b68a35eb07a0975e2a422ba86b8d6fd51dac2b6"
+    },
+    {
+      "file": "taxonomy.part-08.gz",
+      "bytes": 32409927,
+      "sha256": "83a26eabcfe89bd42f75b55e524005e6df893d72e888f559c0169f527f6ff590"
+    },
+    {
+      "file": "taxonomy.part-09.gz",
+      "bytes": 30545510,
+      "sha256": "1a713ffeb240185c15f551ba4972731176e82e43db88828bff745205a589ea22"
+    },
+    {
+      "file": "taxonomy.part-10.gz",
+      "bytes": 13072937,
+      "sha256": "642659d2e5e761e8e443fe938a0038c2ade5cc0786ad12d419ac2a6ee5ef2084"
+    }
+  ]
+}

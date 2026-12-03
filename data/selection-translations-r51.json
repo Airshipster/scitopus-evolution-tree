@@ -1,0 +1,995 @@
+{
+  "source": "https://en.wikipedia.org/w/api.php",
+  "method": "exact VBO-cited English article plus Russian language link",
+  "checked": "2026-10-31",
+  "entries": {
+    "0000661": {
+      "name": "Брохольмер",
+      "englishTitle": "Broholmer"
+    },
+    "0000663": {
+      "name": "Датско-шведская фермерская собака",
+      "englishTitle": "Danish-Swedish Farmdog"
+    },
+    "0000670": {
+      "name": "Пиренейский мастиф",
+      "englishTitle": "Pyrenean Mastiff"
+    },
+    "0100034": {
+      "name": "Австралийская дымчатая кошка",
+      "englishTitle": "Australian Mist"
+    },
+    "0100051": {
+      "name": "Британская короткошёрстная кошка",
+      "englishTitle": "British Longhair"
+    },
+    "0100056": {
+      "name": "Бурмилла",
+      "englishTitle": "Burmilla"
+    },
+    "0100059": {
+      "name": "Калифорнийская сияющая кошка",
+      "englishTitle": "California Spangled"
+    },
+    "0100096": {
+      "name": "Экзотическая кошка",
+      "englishTitle": "Exotic Shorthair"
+    },
+    "0100109": {
+      "name": "Гавана (порода кошек)",
+      "englishTitle": "Havana Brown"
+    },
+    "0100140": {
+      "name": "Кхао-мани",
+      "englishTitle": "Khao Manee"
+    },
+    "0100146": {
+      "name": "Курильский бобтейл",
+      "englishTitle": "Kurilian Bobtail"
+    },
+    "0100162": {
+      "name": "Минскин",
+      "englishTitle": "Minskin"
+    },
+    "0100172": {
+      "name": "Нибелунг (порода кошек)",
+      "englishTitle": "Nebelung"
+    },
+    "0100179": {
+      "name": "Оцикет",
+      "englishTitle": "Ocicat"
+    },
+    "0100184": {
+      "name": "Ориентальная кошка",
+      "englishTitle": "Oriental Shorthair"
+    },
+    "0100189": {
+      "name": "Питерболд",
+      "englishTitle": "Peterbald"
+    },
+    "0100228": {
+      "name": "Сококе",
+      "englishTitle": "Sokoke"
+    },
+    "0100245": {
+      "name": "Тойгер",
+      "englishTitle": "Toyger"
+    },
+    "0100257": {
+      "name": "Йоркская шоколадная кошка",
+      "englishTitle": "York Chocolate"
+    },
+    "0200003": {
+      "name": "Аффенпинчер",
+      "englishTitle": "Affenpinscher"
+    },
+    "0200004": {
+      "name": "Афганская борзая",
+      "englishTitle": "Afghan Hound"
+    },
+    "0200008": {
+      "name": "Эрдельтерьер",
+      "englishTitle": "Airedale Terrier"
+    },
+    "0200010": {
+      "name": "Акита-ину",
+      "englishTitle": "Akita (dog)"
+    },
+    "0200017": {
+      "name": "Аляскинский маламут",
+      "englishTitle": "Alaskan Malamute"
+    },
+    "0200023": {
+      "name": "Альпийская таксообразная гончая",
+      "englishTitle": "Alpine Dachsbracke"
+    },
+    "0200038": {
+      "name": "Американский кокер-спаниель",
+      "englishTitle": "American Cocker Spaniel"
+    },
+    "0200045": {
+      "name": "Английская енотовая гончая",
+      "englishTitle": "American English Coonhound"
+    },
+    "0200046": {
+      "name": "Американская эскимосская собака",
+      "englishTitle": "American Eskimo Dog"
+    },
+    "0200047": {
+      "name": "Американский фоксхаунд",
+      "englishTitle": "American Foxhound"
+    },
+    "0200049": {
+      "name": "Американский голый терьер",
+      "englishTitle": "American Hairless Terrier"
+    },
+    "0200055": {
+      "name": "Американский стаффордширский терьер",
+      "englishTitle": "American Staffordshire Terrier"
+    },
+    "0200059": {
+      "name": "Американский водяной спаниель",
+      "englishTitle": "American Water Spaniel"
+    },
+    "0200068": {
+      "name": "Аппенцеллер зенненхунд",
+      "englishTitle": "Appenzeller Sennenhund"
+    },
+    "0200075": {
+      "name": "Арьежская гончая",
+      "englishTitle": "Ariegeois"
+    },
+    "0200078": {
+      "name": "Артуазская гончая",
+      "englishTitle": "Artois Hound"
+    },
+    "0200088": {
+      "name": "Австралийская пастушья собака",
+      "englishTitle": "Australian Cattle Dog"
+    },
+    "0200090": {
+      "name": "Австралийский келпи",
+      "englishTitle": "Australian Kelpie"
+    },
+    "0200095": {
+      "name": "Австралийская овчарка",
+      "englishTitle": "Australian Shepherd"
+    },
+    "0200097": {
+      "name": "Австралийская короткохвостая пастушья собака",
+      "englishTitle": "Australian Stumpy Tail Cattle Dog"
+    },
+    "0200098": {
+      "name": "Австралийский терьер",
+      "englishTitle": "Australian Terrier"
+    },
+    "0200100": {
+      "name": "Австрийская гончая",
+      "englishTitle": "Austrian Black and Tan Hound"
+    },
+    "0200103": {
+      "name": "Австрийский пинчер",
+      "englishTitle": "Austrian Pinscher"
+    },
+    "0200108": {
+      "name": "Азавак",
+      "englishTitle": "Azawakh"
+    },
+    "0200119": {
+      "name": "Барбет (порода собак)",
+      "englishTitle": "Barbet (dog)"
+    },
+    "0200120": {
+      "name": "Басенджи",
+      "englishTitle": "Basenji"
+    },
+    "0200125": {
+      "name": "Рыжий бретонский бассет",
+      "englishTitle": "Basset Fauve de Bretagne"
+    },
+    "0200126": {
+      "name": "Бассет-хаунд",
+      "englishTitle": "Basset Hound"
+    },
+    "0200131": {
+      "name": "Бигль",
+      "englishTitle": "Beagle"
+    },
+    "0200134": {
+      "name": "Бородатый колли",
+      "englishTitle": "Bearded Collie"
+    },
+    "0200136": {
+      "name": "Босерон",
+      "englishTitle": "Beauceron"
+    },
+    "0200137": {
+      "name": "Бедлингтон-терьер",
+      "englishTitle": "Bedlington Terrier"
+    },
+    "0200158": {
+      "name": "Пикардийская овчарка",
+      "englishTitle": "Berger Picard"
+    },
+    "0200161": {
+      "name": "Бернский зенненхунд",
+      "englishTitle": "Bernese Mountain Dog"
+    },
+    "0200168": {
+      "name": "Чёрно-подпалый кунхаунд",
+      "englishTitle": "Black and Tan Coonhound"
+    },
+    "0200174": {
+      "name": "Чёрный терьер",
+      "englishTitle": "Black Russian Terrier"
+    },
+    "0200175": {
+      "name": "Бладхаунд",
+      "englishTitle": "Bloodhound"
+    },
+    "0200182": {
+      "name": "Голубой пикардийский спаниель",
+      "englishTitle": "Blue Picardy Spaniel"
+    },
+    "0200185": {
+      "name": "Бурбуль",
+      "englishTitle": "Boerboel"
+    },
+    "0200193": {
+      "name": "Бордер-колли",
+      "englishTitle": "Border Collie"
+    },
+    "0200194": {
+      "name": "Бордер-терьер",
+      "englishTitle": "Border Terrier"
+    },
+    "0200197": {
+      "name": "Русская псовая борзая",
+      "englishTitle": "Borzoi"
+    },
+    "0200204": {
+      "name": "Бостон-терьер",
+      "englishTitle": "Boston Terrier"
+    },
+    "0200207": {
+      "name": "Арденнский бувье",
+      "englishTitle": "Bouvier des Ardennes"
+    },
+    "0200208": {
+      "name": "Фландрский бувье",
+      "englishTitle": "Bouvier des Flandres"
+    },
+    "0200210": {
+      "name": "Немецкий боксёр",
+      "englishTitle": "Boxer (dog)"
+    },
+    "0200214": {
+      "name": "Бойкин-спаниель",
+      "englishTitle": "Boykin Spaniel"
+    },
+    "0200215": {
+      "name": "Итальянский бракк",
+      "englishTitle": "Bracco Italiano"
+    },
+    "0200234": {
+      "name": "Бриар (порода собак)",
+      "englishTitle": "Briard"
+    },
+    "0200238": {
+      "name": "Бретонский эпаньоль",
+      "englishTitle": "Brittany (dog)"
+    },
+    "0200255": {
+      "name": "Бультерьер",
+      "englishTitle": "Bull Terrier"
+    },
+    "0200258": {
+      "name": "Английский бульдог",
+      "englishTitle": "Bulldog"
+    },
+    "0200261": {
+      "name": "Бульмастиф",
+      "englishTitle": "Bullmastiff"
+    },
+    "0200267": {
+      "name": "Кернтерьер",
+      "englishTitle": "Cairn Terrier"
+    },
+    "0200274": {
+      "name": "Ханаанская собака",
+      "englishTitle": "Canaan Dog"
+    },
+    "0200275": {
+      "name": "Канадская эскимосская собака",
+      "englishTitle": "Canadian Eskimo Dog"
+    },
+    "0200299": {
+      "name": "Каталонская овчарка",
+      "englishTitle": "Catalan Sheepdog"
+    },
+    "0200304": {
+      "name": "Кавказская овчарка",
+      "englishTitle": "Caucasian Shepherd Dog"
+    },
+    "0200309": {
+      "name": "Кавалер-кинг-чарльз-спаниель",
+      "englishTitle": "Cavalier King Charles Spaniel"
+    },
+    "0200321": {
+      "name": "Среднеазиатская овчарка",
+      "englishTitle": "Central Asian Shepherd Dog"
+    },
+    "0200323": {
+      "name": "Чешский терьер",
+      "englishTitle": "Cesky Terrier"
+    },
+    "0200326": {
+      "name": "Чесапик-бей-ретривер",
+      "englishTitle": "Chesapeake Bay Retriever"
+    },
+    "0200338": {
+      "name": "Чихуахуа",
+      "englishTitle": "Chihuahua (dog)"
+    },
+    "0200353": {
+      "name": "Чинук (порода собак)",
+      "englishTitle": "Chinook (dog)"
+    },
+    "0200361": {
+      "name": "Чау-чау",
+      "englishTitle": "Chow Chow"
+    },
+    "0200365": {
+      "name": "Чирнеко дель Этна",
+      "englishTitle": "Cirneco dell'Etna"
+    },
+    "0200366": {
+      "name": "Кламбер-спаниель",
+      "englishTitle": "Clumber Spaniel"
+    },
+    "0200389": {
+      "name": "Котон-де-тулеар",
+      "englishTitle": "Coton de Tulear"
+    },
+    "0200392": {
+      "name": "Хорватская овчарка",
+      "englishTitle": "Croatian Sheepdog"
+    },
+    "0200397": {
+      "name": "Курчавошёрстный ретривер",
+      "englishTitle": "Curly Coated Retriever"
+    },
+    "0200402": {
+      "name": "Чехословацкая волчья собака",
+      "englishTitle": "Czechoslovakian Wolfdog"
+    },
+    "0200406": {
+      "name": "Такса",
+      "englishTitle": "Dachshund"
+    },
+    "0200427": {
+      "name": "Далматин",
+      "englishTitle": "Dalmatian (dog)"
+    },
+    "0200429": {
+      "name": "Денди-динмонт-терьер",
+      "englishTitle": "Dandie Dinmont Terrier"
+    },
+    "0200445": {
+      "name": "Аргентинский дог",
+      "englishTitle": "Dogo Argentino"
+    },
+    "0200450": {
+      "name": "Бордоский дог",
+      "englishTitle": "Dogue de Bordeaux"
+    },
+    "0200454": {
+      "name": "Древер",
+      "englishTitle": "Drever"
+    },
+    "0200463": {
+      "name": "Голландская овчарка",
+      "englishTitle": "Dutch Shepherd"
+    },
+    "0200467": {
+      "name": "Голландский смоусхонд",
+      "englishTitle": "Dutch Smoushond"
+    },
+    "0200472": {
+      "name": "Восточносибирская лайка",
+      "englishTitle": "East Siberian Laika"
+    },
+    "0200486": {
+      "name": "Английский кокер-спаниель",
+      "englishTitle": "English Cocker Spaniel"
+    },
+    "0200490": {
+      "name": "Английский фоксхаунд",
+      "englishTitle": "English Foxhound"
+    },
+    "0200495": {
+      "name": "Английский сеттер",
+      "englishTitle": "English Setter"
+    },
+    "0200497": {
+      "name": "Английский спрингер-спаниель",
+      "englishTitle": "English Springer Spaniel"
+    },
+    "0200503": {
+      "name": "Энтлебухер зенненхунд",
+      "englishTitle": "Entlebucher Mountain Dog"
+    },
+    "0200509": {
+      "name": "Эштрельская овчарка",
+      "englishTitle": "Estrela Mountain Dog"
+    },
+    "0200512": {
+      "name": "Евразиер",
+      "englishTitle": "Eurasier"
+    },
+    "0200519": {
+      "name": "Филд-спаниель",
+      "englishTitle": "Field Spaniel"
+    },
+    "0200520": {
+      "name": "Бразильский фила",
+      "englishTitle": "Fila Brasileiro"
+    },
+    "0200522": {
+      "name": "Финская гончая",
+      "englishTitle": "Finnish Hound"
+    },
+    "0200523": {
+      "name": "Финский лаппхунд",
+      "englishTitle": "Finnish Lapphund"
+    },
+    "0200526": {
+      "name": "Финский шпиц",
+      "englishTitle": "Finnish Spitz"
+    },
+    "0200528": {
+      "name": "Прямошёрстный ретривер",
+      "englishTitle": "Flat-coated Retriever"
+    },
+    "0200548": {
+      "name": "Французский спаниель",
+      "englishTitle": "French Spaniel"
+    },
+    "0200567": {
+      "name": "Немецкий бракк",
+      "englishTitle": "German Hound"
+    },
+    "0200570": {
+      "name": "Лангхаар",
+      "englishTitle": "German Longhaired Pointer"
+    },
+    "0200583": {
+      "name": "Курцхаар",
+      "englishTitle": "German Shorthaired Pointer"
+    },
+    "0200584": {
+      "name": "Немецкий вахтельхунд",
+      "englishTitle": "German Spaniel"
+    },
+    "0200585": {
+      "name": "Немецкий шпиц",
+      "englishTitle": "German Spitz"
+    },
+    "0200602": {
+      "name": "Дратхаар",
+      "englishTitle": "German Wirehaired Pointer"
+    },
+    "0200604": {
+      "name": "Ризеншнауцер",
+      "englishTitle": "Giant Schnauzer"
+    },
+    "0200609": {
+      "name": "Глен оф Имаал терьер",
+      "englishTitle": "Glen of Imaal Terrier"
+    },
+    "0200610": {
+      "name": "Золотистый ретривер",
+      "englishTitle": "Golden Retriever"
+    },
+    "0200613": {
+      "name": "Шотландский сеттер",
+      "englishTitle": "Gordon Setter"
+    },
+    "0200623": {
+      "name": "Немецкий дог",
+      "englishTitle": "Great Dane"
+    },
+    "0200631": {
+      "name": "Большой швейцарский зенненхунд",
+      "englishTitle": "Greater Swiss Mountain Dog"
+    },
+    "0200636": {
+      "name": "Гренландская собака",
+      "englishTitle": "Greenland Dog"
+    },
+    "0200638": {
+      "name": "Грейхаунд",
+      "englishTitle": "Greyhound"
+    },
+    "0200644": {
+      "name": "Нивернейский гриффон",
+      "englishTitle": "Griffon Nivernais"
+    },
+    "0200660": {
+      "name": "Харьер",
+      "englishTitle": "Harrier (dog)"
+    },
+    "0200671": {
+      "name": "Хоккайдо (порода собак)",
+      "englishTitle": "Hokkaido (dog)"
+    },
+    "0200674": {
+      "name": "Ховаварт",
+      "englishTitle": "Hovawart"
+    },
+    "0200688": {
+      "name": "Поденко ибиценко",
+      "englishTitle": "Ibizan Hound"
+    },
+    "0200692": {
+      "name": "Исландская собака",
+      "englishTitle": "Icelandic Sheepdog"
+    },
+    "0200700": {
+      "name": "Ирландский красно-белый сеттер",
+      "englishTitle": "Irish Red and White Setter"
+    },
+    "0200702": {
+      "name": "Ирландский красный сеттер",
+      "englishTitle": "Irish Setter"
+    },
+    "0200704": {
+      "name": "Ирландский терьер",
+      "englishTitle": "Irish Terrier"
+    },
+    "0200705": {
+      "name": "Ирландский водяной спаниель",
+      "englishTitle": "Irish Water Spaniel"
+    },
+    "0200706": {
+      "name": "Ирландский волкодав",
+      "englishTitle": "Irish Wolfhound"
+    },
+    "0200709": {
+      "name": "Истрийская гончая",
+      "englishTitle": "Istrian Shorthaired Hound"
+    },
+    "0200713": {
+      "name": "Левретка",
+      "englishTitle": "Italian Greyhound"
+    },
+    "0200724": {
+      "name": "Джек-рассел-терьер",
+      "englishTitle": "Jack Russell Terrier"
+    },
+    "0200735": {
+      "name": "Японский хин",
+      "englishTitle": "Japanese Chin"
+    },
+    "0200740": {
+      "name": "Японский шпиц",
+      "englishTitle": "Japanese Spitz"
+    },
+    "0200741": {
+      "name": "Японский терьер",
+      "englishTitle": "Japanese Terrier"
+    },
+    "0200747": {
+      "name": "Каи (порода собак)",
+      "englishTitle": "Kai Ken"
+    },
+    "0200754": {
+      "name": "Карельская медвежья собака",
+      "englishTitle": "Karelian Bear Dog"
+    },
+    "0200764": {
+      "name": "Керри-блю-терьер",
+      "englishTitle": "Kerry Blue Terrier"
+    },
+    "0200765": {
+      "name": "Кинг-чарльз-спаниель",
+      "englishTitle": "King Charles Spaniel"
+    },
+    "0200779": {
+      "name": "Комондор",
+      "englishTitle": "Komondor"
+    },
+    "0200793": {
+      "name": "Кувас",
+      "englishTitle": "Kuvasz"
+    },
+    "0200800": {
+      "name": "Лабрадор-ретривер",
+      "englishTitle": "Labrador Retriever"
+    },
+    "0200804": {
+      "name": "Лаготто-романьоло",
+      "englishTitle": "Lagotto Romagnolo"
+    },
+    "0200807": {
+      "name": "Лейкленд-терьер",
+      "englishTitle": "Lakeland Terrier"
+    },
+    "0200814": {
+      "name": "Лопарская оленегонная собака",
+      "englishTitle": "Lapponian Herder"
+    },
+    "0200819": {
+      "name": "Леонбергер",
+      "englishTitle": "Leonberger"
+    },
+    "0200824": {
+      "name": "Лхасский апсо",
+      "englishTitle": "Lhasa Apso"
+    },
+    "0200856": {
+      "name": "Мальтийская болонка",
+      "englishTitle": "Maltese (dog)"
+    },
+    "0200862": {
+      "name": "Манчестер-терьер",
+      "englishTitle": "Manchester Terrier"
+    },
+    "0200880": {
+      "name": "Миниатюрная американская овчарка",
+      "englishTitle": "Miniature American Shepherd"
+    },
+    "0200893": {
+      "name": "Карликовый пинчер",
+      "englishTitle": "Miniature Pinscher"
+    },
+    "0200896": {
+      "name": "Цвергшнауцер",
+      "englishTitle": "Miniature Schnauzer"
+    },
+    "0200921": {
+      "name": "Муди (порода собак)",
+      "englishTitle": "Mudi"
+    },
+    "0200930": {
+      "name": "Неаполитанский мастиф",
+      "englishTitle": "Neapolitan Mastiff"
+    },
+    "0200938": {
+      "name": "Ньюфаундленд (порода собак)",
+      "englishTitle": "Newfoundland (dog)"
+    },
+    "0200945": {
+      "name": "Норфолк-терьер",
+      "englishTitle": "Norfolk Terrier"
+    },
+    "0200948": {
+      "name": "Норботтен-шпиц",
+      "englishTitle": "Norrbottenspets"
+    },
+    "0200953": {
+      "name": "Норвежский бухунд",
+      "englishTitle": "Norwegian Buhund"
+    },
+    "0200955": {
+      "name": "Норвежский серый элкхунд",
+      "englishTitle": "Norwegian Elkhound"
+    },
+    "0200959": {
+      "name": "Норвежский лундехунд",
+      "englishTitle": "Norwegian Lundehund"
+    },
+    "0200962": {
+      "name": "Норвич-терьер",
+      "englishTitle": "Norwich Terrier"
+    },
+    "0200964": {
+      "name": "Новошотландский ретривер",
+      "englishTitle": "Nova Scotia Duck Tolling Retriever"
+    },
+    "0200969": {
+      "name": "Бобтейл",
+      "englishTitle": "Old English Sheepdog"
+    },
+    "0200980": {
+      "name": "Оттерхаунд",
+      "englishTitle": "Otterhound"
+    },
+    "0200985": {
+      "name": "Континентальный тойспаниель",
+      "englishTitle": "Papillon (dog)"
+    },
+    "0200987": {
+      "name": "Парсон-рассел-терьер",
+      "englishTitle": "Parson Russell Terrier"
+    },
+    "0200994": {
+      "name": "Пекинес",
+      "englishTitle": "Pekingese"
+    },
+    "0201004": {
+      "name": "Перуанская голая собака",
+      "englishTitle": "Peruvian Hairless Dog"
+    },
+    "0201016": {
+      "name": "Фараонова собака",
+      "englishTitle": "Pharaoh Hound"
+    },
+    "0201019": {
+      "name": "Пикардийский спаниель",
+      "englishTitle": "Picardy Spaniel"
+    },
+    "0201029": {
+      "name": "Английский пойнтер",
+      "englishTitle": "Pointer (dog breed)"
+    },
+    "0201032": {
+      "name": "Польский харт",
+      "englishTitle": "Polish Greyhound"
+    },
+    "0201033": {
+      "name": "Польский огар",
+      "englishTitle": "Polish Hound"
+    },
+    "0201035": {
+      "name": "Польская низинная овчарка",
+      "englishTitle": "Polish Lowland Sheepdog"
+    },
+    "0201037": {
+      "name": "Польская подгалянская овчарка",
+      "englishTitle": "Polish Tatra Sheepdog"
+    },
+    "0201043": {
+      "name": "Померанский шпиц",
+      "englishTitle": "Pomeranian (dog)"
+    },
+    "0201046": {
+      "name": "Понт-одемерский спаниель",
+      "englishTitle": "Pont-Audemer Spaniel"
+    },
+    "0201048": {
+      "name": "Пудель",
+      "englishTitle": "Poodle"
+    },
+    "0201064": {
+      "name": "Фарфоровая гончая",
+      "englishTitle": "Porcelaine"
+    },
+    "0201077": {
+      "name": "Португальская водяная собака",
+      "englishTitle": "Portuguese Water Dog"
+    },
+    "0201087": {
+      "name": "Пудельпойнтер",
+      "englishTitle": "Pudelpointer"
+    },
+    "0201089": {
+      "name": "Мопс",
+      "englishTitle": "Pug"
+    },
+    "0201105": {
+      "name": "Пуми (порода собак)",
+      "englishTitle": "Pumi (dog)"
+    },
+    "0201120": {
+      "name": "Рафейру ду Алентежу",
+      "englishTitle": "Rafeiro do Alentejo"
+    },
+    "0201125": {
+      "name": "Рэт-терьер",
+      "englishTitle": "Rat Terrier"
+    },
+    "0201135": {
+      "name": "Родезийский риджбек",
+      "englishTitle": "Rhodesian Ridgeback"
+    },
+    "0201141": {
+      "name": "Румынская миоритская овчарка",
+      "englishTitle": "Romanian Mioritic Shepherd Dog"
+    },
+    "0201143": {
+      "name": "Ротвейлер",
+      "englishTitle": "Rottweiler"
+    },
+    "0201171": {
+      "name": "Салюки",
+      "englishTitle": "Saluki"
+    },
+    "0201174": {
+      "name": "Самоедская собака",
+      "englishTitle": "Samoyed (dog)"
+    },
+    "0201181": {
+      "name": "Шапендуа",
+      "englishTitle": "Schapendoes"
+    },
+    "0201183": {
+      "name": "Гончая Шиллера",
+      "englishTitle": "Schillerstövare"
+    },
+    "0201184": {
+      "name": "Схипперке",
+      "englishTitle": "Schipperke"
+    },
+    "0201195": {
+      "name": "Дирхаунд",
+      "englishTitle": "Scottish Deerhound"
+    },
+    "0201198": {
+      "name": "Шотландский терьер",
+      "englishTitle": "Scottish Terrier"
+    },
+    "0201200": {
+      "name": "Силихем-терьер",
+      "englishTitle": "Sealyham Terrier"
+    },
+    "0201217": {
+      "name": "Шелти",
+      "englishTitle": "Shetland Sheepdog"
+    },
+    "0201220": {
+      "name": "Сиба-ину",
+      "englishTitle": "Shiba Inu"
+    },
+    "0201223": {
+      "name": "Ши-тцу",
+      "englishTitle": "Shih Tzu"
+    },
+    "0201225": {
+      "name": "Сикоку (порода собак)",
+      "englishTitle": "Shikoku (dog)"
+    },
+    "0201233": {
+      "name": "Сибирский хаски",
+      "englishTitle": "Siberian Husky"
+    },
+    "0201240": {
+      "name": "Скайтерьер",
+      "englishTitle": "Skye Terrier"
+    },
+    "0201242": {
+      "name": "Слюги",
+      "englishTitle": "Sloughi"
+    },
+    "0201247": {
+      "name": "Смоландская гончая",
+      "englishTitle": "Smaland Hound"
+    },
+    "0201258": {
+      "name": "Гладкошёрстный фокстерьер",
+      "englishTitle": "Smooth Fox Terrier"
+    },
+    "0201260": {
+      "name": "Ирландский мягкошёрстный пшеничный терьер",
+      "englishTitle": "Soft-Coated Wheaten Terrier"
+    },
+    "0201278": {
+      "name": "Испанский мастиф",
+      "englishTitle": "Spanish Mastiff"
+    },
+    "0201280": {
+      "name": "Испанская водяная собака",
+      "englishTitle": "Spanish Water Dog"
+    },
+    "0201281": {
+      "name": "Итальянский спиноне",
+      "englishTitle": "Spinone Italiano"
+    },
+    "0201296": {
+      "name": "Стаффордширский бультерьер",
+      "englishTitle": "Staffordshire Bull Terrier"
+    },
+    "0201305": {
+      "name": "Австрийский брудастый бракк",
+      "englishTitle": "Styrian Coarse-haired Hound"
+    },
+    "0201309": {
+      "name": "Суссекс-спаниель",
+      "englishTitle": "Sussex Spaniel"
+    },
+    "0201315": {
+      "name": "Шведский лаппхунд",
+      "englishTitle": "Swedish Lapphund"
+    },
+    "0201316": {
+      "name": "Шведский вальхунд",
+      "englishTitle": "Swedish Vallhund"
+    },
+    "0201332": {
+      "name": "Тайваньская собака",
+      "englishTitle": "Taiwan Dog"
+    },
+    "0201340": {
+      "name": "Тедди-рузвельт-терьер",
+      "englishTitle": "Teddy Roosevelt Terrier"
+    },
+    "0201347": {
+      "name": "Тайский бангку",
+      "englishTitle": "Thai Bangkaew Dog"
+    },
+    "0201348": {
+      "name": "Тайский риджбек",
+      "englishTitle": "Thai Ridgeback"
+    },
+    "0201351": {
+      "name": "Тибетский мастиф",
+      "englishTitle": "Tibetan Mastiff"
+    },
+    "0201352": {
+      "name": "Тибетский спаниель",
+      "englishTitle": "Tibetan Spaniel"
+    },
+    "0201353": {
+      "name": "Тибетский терьер",
+      "englishTitle": "Tibetan Terrier"
+    },
+    "0201357": {
+      "name": "Тоса-ину",
+      "englishTitle": "Tosa (dog)"
+    },
+    "0201361": {
+      "name": "Той-фокстерьер",
+      "englishTitle": "Toy Fox Terrier"
+    },
+    "0201374": {
+      "name": "Древесная енотовая гончая",
+      "englishTitle": "Treeing Walker Coonhound"
+    },
+    "0201389": {
+      "name": "Венгерская выжла",
+      "englishTitle": "Vizsla"
+    },
+    "0201401": {
+      "name": "Веймаранер",
+      "englishTitle": "Weimaraner"
+    },
+    "0201411": {
+      "name": "Вельш-спрингер-спаниель",
+      "englishTitle": "Welsh Springer Spaniel"
+    },
+    "0201412": {
+      "name": "Вельштерьер",
+      "englishTitle": "Welsh Terrier"
+    },
+    "0201415": {
+      "name": "Вест-хайленд-уайт-терьер",
+      "englishTitle": "West Highland White Terrier"
+    },
+    "0201416": {
+      "name": "Западносибирская лайка",
+      "englishTitle": "West Siberian Laika"
+    },
+    "0201421": {
+      "name": "Уиппет",
+      "englishTitle": "Whippet"
+    },
+    "0201423": {
+      "name": "Белая швейцарская овчарка",
+      "englishTitle": "White Swiss Shepherd Dog"
+    },
+    "0201424": {
+      "name": "Жесткошёрстный фокстерьер",
+      "englishTitle": "Wire Fox Terrier"
+    },
+    "0201427": {
+      "name": "Гриффон Кортальса",
+      "englishTitle": "Wirehaired Pointing Griffon"
+    },
+    "0201428": {
+      "name": "Венгерская жесткошёрстная выжла",
+      "englishTitle": "Wirehaired Vizsla"
+    },
+    "0201448": {
+      "name": "Йоркширский терьер",
+      "englishTitle": "Yorkshire Terrier"
+    },
+    "0201454": {
+      "name": "Немецкий пинчер",
+      "englishTitle": "German Pinscher"
+    },
+    "0201455": {
+      "name": "Французский бульдог",
+      "englishTitle": "French Bulldog"
+    }
+  }
+}

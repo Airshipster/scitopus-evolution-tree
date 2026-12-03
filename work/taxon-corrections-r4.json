@@ -1,0 +1,906 @@
+{
+  "version": 4,
+  "source": "MDD v2.5 + Reptile Database",
+  "aliases": {
+    "3428": {
+      "id": "mdd-species-lepilemur-jamesi",
+      "scientific": "Lepilemur jamesi",
+      "source": "https://www.mammaldiversity.org/taxon/1001022"
+    },
+    "28538": {
+      "id": "ott7655181",
+      "scientific": "Lepilemur grewcocki",
+      "source": "https://www.mammaldiversity.org/taxon/1001019"
+    },
+    "57134": {
+      "id": "mdd-species-lagothrix-lagothricha",
+      "scientific": "Lagothrix lagothricha",
+      "source": "https://www.mammaldiversity.org/taxon/1000777"
+    },
+    "57313": {
+      "id": "mdd-species-lagothrix-lagothricha",
+      "scientific": "Lagothrix lagothricha",
+      "source": "https://www.mammaldiversity.org/taxon/1000777"
+    },
+    "86162": {
+      "id": "mdd-species-herpailurus-yagouaroundi",
+      "scientific": "Herpailurus yagouaroundi",
+      "source": "https://www.mammaldiversity.org/taxon/1005991"
+    },
+    "86175": {
+      "id": "mdd-species-leopardus-colocola",
+      "scientific": "Leopardus colocola",
+      "source": "https://www.mammaldiversity.org/taxon/1005993"
+    },
+    "101793": {
+      "id": "mdd-species-xanthonycticebus-pygmaeus",
+      "scientific": "Xanthonycticebus pygmaeus",
+      "source": "https://www.mammaldiversity.org/taxon/1001069"
+    },
+    "112838": {
+      "id": "mdd-species-lepilemur-hubbardi",
+      "scientific": "Lepilemur hubbardi",
+      "source": "https://www.mammaldiversity.org/taxon/1001021"
+    },
+    "115444": {
+      "id": "ott689660",
+      "scientific": "Macaca fuscata",
+      "source": "https://www.mammaldiversity.org/taxon/1000607"
+    },
+    "173071": {
+      "id": "mdd-species-sciurocheirus-alleni",
+      "scientific": "Sciurocheirus alleni",
+      "source": "https://www.mammaldiversity.org/taxon/1001056"
+    },
+    "297528": {
+      "id": "mdd-species-lagothrix-lagothricha",
+      "scientific": "Lagothrix lagothricha",
+      "source": "https://www.mammaldiversity.org/taxon/1000777"
+    },
+    "298261": {
+      "id": "mdd-species-mico-humilis",
+      "scientific": "Mico humilis",
+      "source": "https://www.mammaldiversity.org/taxon/1000796"
+    },
+    "311705": {
+      "id": "ott203191",
+      "scientific": "Cercopithecus mitis",
+      "source": "https://www.mammaldiversity.org/taxon/1000574"
+    },
+    "323055": {
+      "id": "mdd-species-paragalago-granti",
+      "scientific": "Paragalago granti",
+      "source": "https://www.mammaldiversity.org/taxon/1001052"
+    },
+    "323060": {
+      "id": "mdd-species-sciurocheirus-gabonensis",
+      "scientific": "Sciurocheirus gabonensis",
+      "source": "https://www.mammaldiversity.org/taxon/1001057"
+    },
+    "346728": {
+      "id": "ott247341",
+      "scientific": "Canis lupus",
+      "source": "https://www.mammaldiversity.org/taxon/1005943"
+    },
+    "387144": {
+      "id": "ott415576",
+      "scientific": "Microcebus lehilahytsara",
+      "source": "https://www.mammaldiversity.org/taxon/1000950"
+    },
+    "418475": {
+      "id": "ott280108",
+      "scientific": "Prionailurus bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006012"
+    },
+    "429033": {
+      "id": "mdd-species-saguinus-weddellii",
+      "scientific": "Saguinus weddellii",
+      "source": "https://www.mammaldiversity.org/taxon/1000827"
+    },
+    "441927": {
+      "id": "ott231275",
+      "scientific": "Lepilemur dorsalis",
+      "source": "https://www.mammaldiversity.org/taxon/1001016"
+    },
+    "481551": {
+      "id": "ott148505",
+      "scientific": "Microcebus ravelobensis",
+      "source": "https://www.mammaldiversity.org/taxon/1000959"
+    },
+    "481552": {
+      "id": "ott560998",
+      "scientific": "Microcebus mamiratra",
+      "source": "https://www.mammaldiversity.org/taxon/1000952"
+    },
+    "489225": {
+      "id": "mdd-species-cebuella-pygmaea",
+      "scientific": "Cebuella pygmaea",
+      "source": "https://www.mammaldiversity.org/taxon/1000786"
+    },
+    "514751": {
+      "id": "mdd-species-semnopithecus-johnii",
+      "scientific": "Semnopithecus johnii",
+      "source": "https://www.mammaldiversity.org/taxon/1000691"
+    },
+    "552575": {
+      "id": "ott7067594",
+      "scientific": "Paragalago zanzibaricus",
+      "source": "https://www.mammaldiversity.org/taxon/1001055"
+    },
+    "571889": {
+      "id": "ott101531",
+      "scientific": "Chiropotes chiropotes",
+      "source": "https://www.mammaldiversity.org/taxon/1000898"
+    },
+    "571892": {
+      "id": "mdd-species-chiropotes-utahicki",
+      "scientific": "Chiropotes utahicki",
+      "source": "https://www.mammaldiversity.org/taxon/1000901"
+    },
+    "621176": {
+      "id": "mdd-species-lupulella-adusta",
+      "scientific": "Lupulella adusta",
+      "source": "https://www.mammaldiversity.org/taxon/1005952"
+    },
+    "660447": {
+      "id": "mdd-species-caracal-auratus",
+      "scientific": "Caracal auratus",
+      "source": "https://www.mammaldiversity.org/taxon/1005980"
+    },
+    "666235": {
+      "id": "mdd-species-lupulella-mesomelas",
+      "scientific": "Lupulella mesomelas",
+      "source": "https://www.mammaldiversity.org/taxon/1005953"
+    },
+    "679563": {
+      "id": "mdd-species-paragalago-orinus",
+      "scientific": "Paragalago orinus",
+      "source": "https://www.mammaldiversity.org/taxon/1001053"
+    },
+    "679564": {
+      "id": "ott863763",
+      "scientific": "Otolemur crassicaudatus",
+      "source": "https://www.mammaldiversity.org/taxon/1001049"
+    },
+    "721477": {
+      "id": "mdd-species-semnopithecus-vetulus",
+      "scientific": "Semnopithecus vetulus",
+      "source": "https://www.mammaldiversity.org/taxon/1000694"
+    },
+    "757737": {
+      "id": "ott7655182",
+      "scientific": "Lepilemur sahamalaza",
+      "source": "https://www.mammaldiversity.org/taxon/1001032"
+    },
+    "776070": {
+      "id": "mdd-species-lycalopex-grisea",
+      "scientific": "Lycalopex grisea",
+      "source": "https://www.mammaldiversity.org/taxon/1005956"
+    },
+    "839340": {
+      "id": "mdd-species-lycalopex-gymnocerca",
+      "scientific": "Lycalopex gymnocerca",
+      "source": "https://www.mammaldiversity.org/taxon/1005957"
+    },
+    "913299": {
+      "id": "mdd-species-aotus-nancymai",
+      "scientific": "Aotus nancymai",
+      "source": "https://www.mammaldiversity.org/taxon/1000750"
+    },
+    "955071": {
+      "id": "ott1015216",
+      "scientific": "Saguinus nigricollis",
+      "source": "https://www.mammaldiversity.org/taxon/1000822"
+    },
+    "968680": {
+      "id": "mdd-species-lagothrix-lagothricha",
+      "scientific": "Lagothrix lagothricha",
+      "source": "https://www.mammaldiversity.org/taxon/1000777"
+    },
+    "1091914": {
+      "id": "mdd-species-semnopithecus-vetulus",
+      "scientific": "Semnopithecus vetulus",
+      "source": "https://www.mammaldiversity.org/taxon/1000694"
+    },
+    "3607491": {
+      "id": "mdd-species-paragalago-rondoensis",
+      "scientific": "Paragalago rondoensis",
+      "source": "https://www.mammaldiversity.org/taxon/1001054"
+    },
+    "3607492": {
+      "id": "ott7067593",
+      "scientific": "Paragalago cocos",
+      "source": "https://www.mammaldiversity.org/taxon/1001051"
+    },
+    "3607514": {
+      "id": "mdd-species-lepilemur-ahmansoni",
+      "scientific": "Lepilemur ahmansoni",
+      "source": "https://www.mammaldiversity.org/taxon/1001013"
+    },
+    "3607515": {
+      "id": "ott7655183",
+      "scientific": "Lepilemur wrighti",
+      "source": "https://www.mammaldiversity.org/taxon/1001037"
+    },
+    "3607545": {
+      "id": "ott791699",
+      "scientific": "Alouatta seniculus",
+      "source": "https://www.mammaldiversity.org/taxon/1000765"
+    },
+    "3607561": {
+      "id": "mdd-species-mico-chrysoleucos",
+      "scientific": "Mico chrysoleucos",
+      "source": "https://www.mammaldiversity.org/taxon/1000793"
+    },
+    "3607574": {
+      "id": "ott210729",
+      "scientific": "Plecturocebus caligatus",
+      "source": "https://www.mammaldiversity.org/taxon/1000872"
+    },
+    "3607575": {
+      "id": "mdd-species-plecturocebus-ornatus",
+      "scientific": "Plecturocebus ornatus",
+      "source": "https://www.mammaldiversity.org/taxon/1000885"
+    },
+    "3607578": {
+      "id": "ott34118",
+      "scientific": "Plecturocebus cupreus",
+      "source": "https://www.mammaldiversity.org/taxon/1000875"
+    },
+    "3607579": {
+      "id": "ott7655124",
+      "scientific": "Plecturocebus toppini",
+      "source": "https://www.mammaldiversity.org/taxon/1000889"
+    },
+    "3607587": {
+      "id": "ott210729",
+      "scientific": "Plecturocebus caligatus",
+      "source": "https://www.mammaldiversity.org/taxon/1000872"
+    },
+    "3607591": {
+      "id": "ott1058663",
+      "scientific": "Cheracebus torquatus",
+      "source": "https://www.mammaldiversity.org/taxon/1000867"
+    },
+    "3607598": {
+      "id": "ott338636",
+      "scientific": "Aotus brumbacki",
+      "source": "https://www.mammaldiversity.org/taxon/1000745"
+    },
+    "3607604": {
+      "id": "ott203191",
+      "scientific": "Cercopithecus mitis",
+      "source": "https://www.mammaldiversity.org/taxon/1000574"
+    },
+    "3607605": {
+      "id": "ott203191",
+      "scientific": "Cercopithecus mitis",
+      "source": "https://www.mammaldiversity.org/taxon/1000574"
+    },
+    "3607607": {
+      "id": "mdd-species-chlorocebus-dryas",
+      "scientific": "Chlorocebus dryas",
+      "source": "https://www.mammaldiversity.org/taxon/1000568"
+    },
+    "4117712": {
+      "id": "ott532147",
+      "scientific": "Microcebus jollyae",
+      "source": "https://www.mammaldiversity.org/taxon/1000948"
+    },
+    "4941439": {
+      "id": "ott339040",
+      "scientific": "Perodicticus potto",
+      "source": "https://www.mammaldiversity.org/taxon/1001074"
+    },
+    "5839498": {
+      "id": "ott7655181",
+      "scientific": "Lepilemur grewcocki",
+      "source": "https://www.mammaldiversity.org/taxon/1001019"
+    },
+    "5925586": {
+      "id": "mdd-species-plecturocebus-caquetensis",
+      "scientific": "Plecturocebus caquetensis",
+      "source": "https://www.mammaldiversity.org/taxon/1000873"
+    },
+    "6145117": {
+      "id": "ott689660",
+      "scientific": "Macaca fuscata",
+      "source": "https://www.mammaldiversity.org/taxon/1000607"
+    },
+    "6145127": {
+      "id": "mdd-species-piliocolobus-waldroni",
+      "scientific": "Piliocolobus waldroni",
+      "source": "https://www.mammaldiversity.org/taxon/1000657"
+    },
+    "6145175": {
+      "id": "mdd-species-saguinus-ursula",
+      "scientific": "Saguinus ursula",
+      "source": "https://www.mammaldiversity.org/taxon/1000826"
+    },
+    "6145179": {
+      "id": "ott197032",
+      "scientific": "Cebus albifrons",
+      "source": "https://www.mammaldiversity.org/taxon/1000829"
+    },
+    "6145181": {
+      "id": "ott913293",
+      "scientific": "Cebus olivaceus",
+      "source": "https://www.mammaldiversity.org/taxon/1000839"
+    },
+    "6145182": {
+      "id": "ott197032",
+      "scientific": "Cebus albifrons",
+      "source": "https://www.mammaldiversity.org/taxon/1000829"
+    },
+    "6145183": {
+      "id": "ott197032",
+      "scientific": "Cebus albifrons",
+      "source": "https://www.mammaldiversity.org/taxon/1000829"
+    },
+    "6145184": {
+      "id": "ott217252",
+      "scientific": "Cebus capucinus",
+      "source": "https://www.mammaldiversity.org/taxon/1000831"
+    },
+    "6145186": {
+      "id": "ott197032",
+      "scientific": "Cebus albifrons",
+      "source": "https://www.mammaldiversity.org/taxon/1000829"
+    },
+    "6145189": {
+      "id": "ott197032",
+      "scientific": "Cebus albifrons",
+      "source": "https://www.mammaldiversity.org/taxon/1000829"
+    },
+    "6145190": {
+      "id": "ott197032",
+      "scientific": "Cebus albifrons",
+      "source": "https://www.mammaldiversity.org/taxon/1000829"
+    },
+    "6145191": {
+      "id": "ott197032",
+      "scientific": "Cebus albifrons",
+      "source": "https://www.mammaldiversity.org/taxon/1000829"
+    },
+    "6145211": {
+      "id": "ott6145210",
+      "scientific": "Pithecia hirsuta",
+      "source": "https://www.mammaldiversity.org/taxon/1000906"
+    },
+    "6145214": {
+      "id": "ott1058640",
+      "scientific": "Pithecia irrorata",
+      "source": "https://www.mammaldiversity.org/taxon/1000908"
+    },
+    "6145216": {
+      "id": "ott1058640",
+      "scientific": "Pithecia irrorata",
+      "source": "https://www.mammaldiversity.org/taxon/1000908"
+    },
+    "6145217": {
+      "id": "ott1058640",
+      "scientific": "Pithecia irrorata",
+      "source": "https://www.mammaldiversity.org/taxon/1000908"
+    },
+    "6145230": {
+      "id": "ott721280",
+      "scientific": "Tarsius tarsier",
+      "source": "https://www.mammaldiversity.org/taxon/1000926"
+    },
+    "6145382": {
+      "id": "mdd-species-canis-familiaris",
+      "scientific": "Canis familiaris",
+      "source": "https://www.mammaldiversity.org/taxon/1005940"
+    },
+    "6145383": {
+      "id": "mdd-species-canis-familiaris",
+      "scientific": "Canis familiaris",
+      "source": "https://www.mammaldiversity.org/taxon/1005940"
+    },
+    "6145398": {
+      "id": "ott313163",
+      "scientific": "Cuon alpinus",
+      "source": "https://www.mammaldiversity.org/taxon/1005949"
+    },
+    "6145431": {
+      "id": "ott315465",
+      "scientific": "Vulpes zerda",
+      "source": "https://www.mammaldiversity.org/taxon/1005978"
+    },
+    "6145642": {
+      "id": "ott886829",
+      "scientific": "Lynx lynx",
+      "source": "https://www.mammaldiversity.org/taxon/1006007"
+    },
+    "6149859": {
+      "id": "ott335590",
+      "scientific": "Alligator mississippiensis",
+      "source": "https://reptile-database.reptarium.cz/Alligator/mississippiensis"
+    },
+    "7067563": {
+      "id": "mdd-species-lagothrix-lagothricha",
+      "scientific": "Lagothrix lagothricha",
+      "source": "https://www.mammaldiversity.org/taxon/1000777"
+    },
+    "7067589": {
+      "id": "ott311211",
+      "scientific": "Microcebus murinus",
+      "source": "https://www.mammaldiversity.org/taxon/1000957"
+    },
+    "7655020": {
+      "id": "ott949841",
+      "scientific": "Cercopithecus petaurista",
+      "source": "https://www.mammaldiversity.org/taxon/1000578"
+    },
+    "7655021": {
+      "id": "ott80548",
+      "scientific": "Cercopithecus pogonias",
+      "source": "https://www.mammaldiversity.org/taxon/1000579"
+    },
+    "7655022": {
+      "id": "ott203154",
+      "scientific": "Cercopithecus nictitans",
+      "source": "https://www.mammaldiversity.org/taxon/1000577"
+    },
+    "7655023": {
+      "id": "ott203191",
+      "scientific": "Cercopithecus mitis",
+      "source": "https://www.mammaldiversity.org/taxon/1000574"
+    },
+    "7655024": {
+      "id": "ott203154",
+      "scientific": "Cercopithecus nictitans",
+      "source": "https://www.mammaldiversity.org/taxon/1000577"
+    },
+    "7655025": {
+      "id": "ott203154",
+      "scientific": "Cercopithecus nictitans",
+      "source": "https://www.mammaldiversity.org/taxon/1000577"
+    },
+    "7655027": {
+      "id": "ott80548",
+      "scientific": "Cercopithecus pogonias",
+      "source": "https://www.mammaldiversity.org/taxon/1000579"
+    },
+    "7655028": {
+      "id": "ott203191",
+      "scientific": "Cercopithecus mitis",
+      "source": "https://www.mammaldiversity.org/taxon/1000574"
+    },
+    "7655030": {
+      "id": "ott7655031",
+      "scientific": "Erythrocebus poliophaeus",
+      "source": "https://www.mammaldiversity.org/taxon/1000591"
+    },
+    "7655037": {
+      "id": "ott1013930",
+      "scientific": "Piliocolobus foai",
+      "source": "https://www.mammaldiversity.org/taxon/1000644"
+    },
+    "7655038": {
+      "id": "ott554556",
+      "scientific": "Lophocebus albigena",
+      "source": "https://www.mammaldiversity.org/taxon/1000601"
+    },
+    "7655040": {
+      "id": "ott406006",
+      "scientific": "Presbytis melalophos",
+      "source": "https://www.mammaldiversity.org/taxon/1000667"
+    },
+    "7655041": {
+      "id": "ott118938",
+      "scientific": "Trachypithecus pileatus",
+      "source": "https://www.mammaldiversity.org/taxon/1000712"
+    },
+    "7655043": {
+      "id": "mdd-species-semnopithecus-vetulus",
+      "scientific": "Semnopithecus vetulus",
+      "source": "https://www.mammaldiversity.org/taxon/1000694"
+    },
+    "7655048": {
+      "id": "ott3607627",
+      "scientific": "Presbytis natunae",
+      "source": "https://www.mammaldiversity.org/taxon/1000669"
+    },
+    "7655049": {
+      "id": "mdd-species-semnopithecus-vetulus",
+      "scientific": "Semnopithecus vetulus",
+      "source": "https://www.mammaldiversity.org/taxon/1000694"
+    },
+    "7655098": {
+      "id": "ott1058659",
+      "scientific": "Aotus azarae",
+      "source": "https://www.mammaldiversity.org/taxon/1000744"
+    },
+    "7655099": {
+      "id": "ott685855",
+      "scientific": "Aotus vociferans",
+      "source": "https://www.mammaldiversity.org/taxon/1000753"
+    },
+    "7655100": {
+      "id": "ott558066",
+      "scientific": "Alouatta pigra",
+      "source": "https://www.mammaldiversity.org/taxon/1000763"
+    },
+    "7655105": {
+      "id": "ott683993",
+      "scientific": "Mico humeralifer",
+      "source": "https://www.mammaldiversity.org/taxon/1000795"
+    },
+    "7655115": {
+      "id": "ott197026",
+      "scientific": "Sapajus apella",
+      "source": "https://www.mammaldiversity.org/taxon/1000843"
+    },
+    "7655116": {
+      "id": "ott775268",
+      "scientific": "Sapajus cay",
+      "source": "https://www.mammaldiversity.org/taxon/1000844"
+    },
+    "7655172": {
+      "id": "ott148500",
+      "scientific": "Microcebus rufus",
+      "source": "https://www.mammaldiversity.org/taxon/1000960"
+    },
+    "7655173": {
+      "id": "ott133625",
+      "scientific": "Microcebus simmonsi",
+      "source": "https://www.mammaldiversity.org/taxon/1000962"
+    },
+    "7655174": {
+      "id": "ott311211",
+      "scientific": "Microcebus murinus",
+      "source": "https://www.mammaldiversity.org/taxon/1000957"
+    },
+    "7655187": {
+      "id": "ott863751",
+      "scientific": "Galago senegalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1001045"
+    },
+    "7655188": {
+      "id": "ott653041",
+      "scientific": "Galagoides demidoff",
+      "source": "https://www.mammaldiversity.org/taxon/1001046"
+    },
+    "7655189": {
+      "id": "ott863751",
+      "scientific": "Galago senegalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1001045"
+    },
+    "7655190": {
+      "id": "ott311211",
+      "scientific": "Microcebus murinus",
+      "source": "https://www.mammaldiversity.org/taxon/1000957"
+    },
+    "7655192": {
+      "id": "ott653041",
+      "scientific": "Galagoides demidoff",
+      "source": "https://www.mammaldiversity.org/taxon/1001046"
+    },
+    "7655194": {
+      "id": "ott7067594",
+      "scientific": "Paragalago zanzibaricus",
+      "source": "https://www.mammaldiversity.org/taxon/1001055"
+    },
+    "7655195": {
+      "id": "ott152022",
+      "scientific": "Loris tardigradus",
+      "source": "https://www.mammaldiversity.org/taxon/1001060"
+    },
+    "7655196": {
+      "id": "ott673378",
+      "scientific": "Loris lydekkerianus",
+      "source": "https://www.mammaldiversity.org/taxon/1001059"
+    },
+    "7655934": {
+      "id": "ott247341",
+      "scientific": "Canis lupus",
+      "source": "https://www.mammaldiversity.org/taxon/1005943"
+    },
+    "7655935": {
+      "id": "ott3612511",
+      "scientific": "Vulpes bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1005967"
+    },
+    "7655937": {
+      "id": "ott313163",
+      "scientific": "Cuon alpinus",
+      "source": "https://www.mammaldiversity.org/taxon/1005949"
+    },
+    "7655940": {
+      "id": "ott821964",
+      "scientific": "Vulpes vulpes",
+      "source": "https://www.mammaldiversity.org/taxon/1005977"
+    },
+    "7655941": {
+      "id": "ott3612511",
+      "scientific": "Vulpes bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1005967"
+    },
+    "7655942": {
+      "id": "ott621168",
+      "scientific": "Canis aureus",
+      "source": "https://www.mammaldiversity.org/taxon/1005939"
+    },
+    "7655943": {
+      "id": "mdd-species-lupulella-adusta",
+      "scientific": "Lupulella adusta",
+      "source": "https://www.mammaldiversity.org/taxon/1005952"
+    },
+    "7655946": {
+      "id": "ott621168",
+      "scientific": "Canis aureus",
+      "source": "https://www.mammaldiversity.org/taxon/1005939"
+    },
+    "7655948": {
+      "id": "ott247341",
+      "scientific": "Canis lupus",
+      "source": "https://www.mammaldiversity.org/taxon/1005943"
+    },
+    "7655951": {
+      "id": "ott313163",
+      "scientific": "Cuon alpinus",
+      "source": "https://www.mammaldiversity.org/taxon/1005949"
+    },
+    "7655952": {
+      "id": "mdd-species-lycalopex-vetula",
+      "scientific": "Lycalopex vetula",
+      "source": "https://www.mammaldiversity.org/taxon/1005959"
+    },
+    "7655957": {
+      "id": "ott313163",
+      "scientific": "Cuon alpinus",
+      "source": "https://www.mammaldiversity.org/taxon/1005949"
+    },
+    "7655962": {
+      "id": "mdd-species-lycalopex-vetula",
+      "scientific": "Lycalopex vetula",
+      "source": "https://www.mammaldiversity.org/taxon/1005959"
+    },
+    "7655964": {
+      "id": "ott949680",
+      "scientific": "Nyctereutes procyonoides",
+      "source": "https://www.mammaldiversity.org/taxon/1005961"
+    },
+    "7655965": {
+      "id": "ott821973",
+      "scientific": "Otocyon megalotis",
+      "source": "https://www.mammaldiversity.org/taxon/1005963"
+    },
+    "7655968": {
+      "id": "mdd-species-lycalopex-gymnocerca",
+      "scientific": "Lycalopex gymnocerca",
+      "source": "https://www.mammaldiversity.org/taxon/1005957"
+    },
+    "7655969": {
+      "id": "ott776077",
+      "scientific": "Lycalopex culpaeus",
+      "source": "https://www.mammaldiversity.org/taxon/1005954"
+    },
+    "7655970": {
+      "id": "ott776077",
+      "scientific": "Lycalopex culpaeus",
+      "source": "https://www.mammaldiversity.org/taxon/1005954"
+    },
+    "7655971": {
+      "id": "mdd-species-lycalopex-gymnocerca",
+      "scientific": "Lycalopex gymnocerca",
+      "source": "https://www.mammaldiversity.org/taxon/1005957"
+    },
+    "7655974": {
+      "id": "ott821964",
+      "scientific": "Vulpes vulpes",
+      "source": "https://www.mammaldiversity.org/taxon/1005977"
+    },
+    "7655975": {
+      "id": "ott821964",
+      "scientific": "Vulpes vulpes",
+      "source": "https://www.mammaldiversity.org/taxon/1005977"
+    },
+    "7655976": {
+      "id": "ott821964",
+      "scientific": "Vulpes vulpes",
+      "source": "https://www.mammaldiversity.org/taxon/1005977"
+    },
+    "7655977": {
+      "id": "ott821964",
+      "scientific": "Vulpes vulpes",
+      "source": "https://www.mammaldiversity.org/taxon/1005977"
+    },
+    "7655979": {
+      "id": "ott419501",
+      "scientific": "Vulpes rueppellii",
+      "source": "https://www.mammaldiversity.org/taxon/1005975"
+    },
+    "7656106": {
+      "id": "ott872567",
+      "scientific": "Ursus arctos",
+      "source": "https://www.mammaldiversity.org/taxon/1005935"
+    },
+    "7656107": {
+      "id": "ott679667",
+      "scientific": "Tremarctos ornatus",
+      "source": "https://www.mammaldiversity.org/taxon/1005931"
+    },
+    "7656109": {
+      "id": "ott872580",
+      "scientific": "Ursus thibetanus",
+      "source": "https://www.mammaldiversity.org/taxon/1005937"
+    },
+    "7656115": {
+      "id": "ott983181",
+      "scientific": "Felis chaus",
+      "source": "https://www.mammaldiversity.org/taxon/1005986"
+    },
+    "7656116": {
+      "id": "ott563166",
+      "scientific": "Felis catus",
+      "source": "https://www.mammaldiversity.org/taxon/1005985"
+    },
+    "7656119": {
+      "id": "mdd-species-felis-lybica",
+      "scientific": "Felis lybica",
+      "source": "https://www.mammaldiversity.org/taxon/1005987"
+    },
+    "7656120": {
+      "id": "ott280108",
+      "scientific": "Prionailurus bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006012"
+    },
+    "7656122": {
+      "id": "mdd-species-prionailurus-javanensis",
+      "scientific": "Prionailurus javanensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006013"
+    },
+    "7656124": {
+      "id": "ott280108",
+      "scientific": "Prionailurus bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006012"
+    },
+    "7656125": {
+      "id": "ott763025",
+      "scientific": "Catopuma temminckii",
+      "source": "https://www.mammaldiversity.org/taxon/1005983"
+    },
+    "7656126": {
+      "id": "ott280108",
+      "scientific": "Prionailurus bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006012"
+    },
+    "7656128": {
+      "id": "mdd-species-felis-lybica",
+      "scientific": "Felis lybica",
+      "source": "https://www.mammaldiversity.org/taxon/1005987"
+    },
+    "7656130": {
+      "id": "ott280108",
+      "scientific": "Prionailurus bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006012"
+    },
+    "7656131": {
+      "id": "ott774303",
+      "scientific": "Leopardus geoffroyi",
+      "source": "https://www.mammaldiversity.org/taxon/1005996"
+    },
+    "7656134": {
+      "id": "ott563166",
+      "scientific": "Felis catus",
+      "source": "https://www.mammaldiversity.org/taxon/1005985"
+    },
+    "7656135": {
+      "id": "ott280108",
+      "scientific": "Prionailurus bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006012"
+    },
+    "7656136": {
+      "id": "mdd-species-caracal-auratus",
+      "scientific": "Caracal auratus",
+      "source": "https://www.mammaldiversity.org/taxon/1005980"
+    },
+    "7656138": {
+      "id": "ott280108",
+      "scientific": "Prionailurus bengalensis",
+      "source": "https://www.mammaldiversity.org/taxon/1006012"
+    }
+  },
+  "excluded": {
+    "116961": "Technical or unidentified source record",
+    "147337": "Technical or unidentified source record",
+    "210870": "Technical or unidentified source record",
+    "240208": "Technical or unidentified source record",
+    "246708": "Technical or unidentified source record",
+    "274346": "Technical or unidentified source record",
+    "293720": "Technical or unidentified source record",
+    "480562": "Technical or unidentified source record",
+    "632025": "Technical or unidentified source record",
+    "797343": "Technical or unidentified source record",
+    "875552": "Technical or unidentified source record",
+    "900343": "Technical or unidentified source record",
+    "900350": "Technical or unidentified source record",
+    "4117979": "Technical or unidentified source record",
+    "4941869": "Technical or unidentified source record",
+    "4941893": "Technical or unidentified source record",
+    "4941918": "Technical or unidentified source record",
+    "4941920": "Technical or unidentified source record",
+    "4943691": "Technical or unidentified source record",
+    "4949613": "Technical or unidentified source record",
+    "4953903": "Technical or unidentified source record",
+    "4956541": "Technical or unidentified source record",
+    "4967509": "Technical or unidentified source record",
+    "5004790": "Technical or unidentified source record",
+    "5012184": "Technical or unidentified source record",
+    "5292853": "Technical or unidentified source record",
+    "6158569": "Technical or unidentified source record",
+    "7067545": "Technical or unidentified source record",
+    "7068058": "Technical or unidentified source record",
+    "7494058": "Technical or unidentified source record",
+    "7509102": "Technical or unidentified source record"
+  },
+  "unconfirmed": {
+    "68775": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "172749": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "266464": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "313153": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "346723": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "626920": "No confirmed current descendant in the prepared MDD subset",
+    "659847": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "660441": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "660451": "No confirmed current descendant in the prepared MDD subset",
+    "702152": "No confirmed current descendant in the prepared MDD subset",
+    "945338": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "1015234": "No confirmed current descendant in the prepared MDD subset",
+    "1056455": "No confirmed current descendant in the prepared MDD subset",
+    "1063922": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "1072537": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "1072539": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "3612546": "No confirmed current descendant in the prepared MDD subset",
+    "4117931": "No confirmed current descendant in the prepared MDD subset",
+    "4941438": "No confirmed current descendant in the prepared MDD subset",
+    "5835572": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "6145185": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "6145650": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7067556": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7067564": "No confirmed current descendant in the prepared MDD subset",
+    "7655026": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655032": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655039": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655050": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655051": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655052": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655106": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655108": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655114": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655120": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655122": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655178": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655180": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655930": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655931": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655933": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655936": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655939": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655949": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655950": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655953": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655954": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655956": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655958": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655966": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655973": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655978": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7655981": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656094": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656095": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656096": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656121": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656123": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656129": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656132": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656137": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656140": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656142": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656143": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656144": "Not confirmed as a currently accepted mammal species in MDD v2.5",
+    "7656145": "Not confirmed as a currently accepted mammal species in MDD v2.5"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "revision": 58,
+  "description": "Source-backed correction of relationships affected by grafting named taxonomic groups outside their original synthetic-tree ancestor.",
+  "sourceContainment": "Restore a missing named ancestor only when OpenTree's synthetic tree and taxonomy both support it, it lies within the existing broader branch, neither record has uncertainty flags or a protected MDD path, and a projected sample of source-backed nodes gains no conflicting clades.",
+  "wholeSourceGrafts": "Also recover source-backed ancestors of entire taxonomy-only groups when OTT taxonomy and every source-backed named descendant agree, the moved group and target are unflagged, intermediate paths have no placement-uncertainty flags, moves are disjoint, protected mammal paths remain unchanged, and neither sampled phylogenetic projection nor complete direct-containment comparison gains a conflict. The OTT sibling_higher rank warning is allowed only on intermediate taxa. Unresolved differences remain warnings, not proven errors.",
+  "sources": [
+    "https://api.opentreeoflife.org/v3/tree_of_life/mrca",
+    "https://pubmed.ncbi.nlm.nih.gov/22839781/",
+    "https://pubmed.ncbi.nlm.nih.gov/42208530/",
+    "https://github.com/OpenTreeOfLife/reference-taxonomy/blob/master/doc/taxon-flags.md"
+  ],
+  "moves": [
+    {"id":"turtles","from":"junction-232","toOtt":4947372},
+    {"id":"archosaurs","from":"sauropsids","toOtt":4947372}
+  ],
+  "group": {
+    "ott": 4947372,
+    "scientific": "Archelosauria",
+    "name": "Архелозавры",
+    "note": "В этой трактовке черепахи и архозавры — родственные ветви с общим предком. Место отдельных ископаемых групп изучается."
+  }
+}
